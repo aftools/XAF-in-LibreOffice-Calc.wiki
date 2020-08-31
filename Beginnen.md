@@ -14,7 +14,7 @@ Het import filter 'XAF32_Import' moet éénmalig worden geïnstalleerd, daarna k
 ### Installeren
 Download het bestand '[XAF32_Import](https://github.com/aftools/XAF-in-LibreOffice-Calc/blob/master/XAF32_import.jar)' van de startpagina.  
 In LibreOffice-Calc kiest u 
-
+ (ToDo: nog aanvullen ..... )
 
  
 
